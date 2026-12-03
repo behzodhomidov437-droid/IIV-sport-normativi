@@ -1,0 +1,6 @@
+{
+  "name": "IIV Sport Control — 600-сон буйруқ баҳолаш тизими",
+  "description": "Ўзбекистон Республикаси Ички ишлар вазирининг 2025 йил 10 октябрдаги 600-сон буйруғи асосида амалдаги ИИВ ходимларининг жисмоний, ўқ отиш ва назарий тайёргарлигини баҳолаш тизими.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
